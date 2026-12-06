@@ -1,0 +1,4 @@
+내 장면에서 Reflection Probe가 제대로 비추지 못하는 물체는 물결 실드다.
+실드는 플레이 중 클릭에 반응하는 투명 오브젝트라 Reflection Probe Static으로 표시하지 않았다.
+Baked Reflection Probe는 베이크된 큐브맵을 사용하고 Reflection Probe Static으로 지정된 정적 오브젝트만 반사에 포함하므로, 실드와 충격파 링은 웅덩이에 반영되지 않는다.
+움직이는 실드까지 반사하려면 실시간 프로브 갱신이 필요하지만 렌더링 비용이 커진다.

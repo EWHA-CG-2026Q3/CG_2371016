@@ -1,0 +1,6 @@
+실드 셰이더 그래프의 계산 순서
+Normal Vector (World)와 View Direction (World)을 Dot Product에 연결합니다.
+One Minus로 시선 가장자리 값을 만들고 Power로 Rim Power를 적용한 다음 Smoothstep으로 테두리를 부드럽게 만듭니다.
+Body Color는 Opacity와 곱해 가운데 투명도를 조절합니다.
+Maximum 노드에서 가장자리 알파와 가운데 알파를 비교해 최종 알파를 출력합니다. 따라서 Opacity가 0이어도 가장자리 알파는 유지되고, 가운데는 0이 됩니다.
+클릭 링은 실드 표면의 구면 좌표에서 확장 각도를 매 프레임 키우며, 시간에 따라 링 알파를 낮춥니다.
